@@ -61,6 +61,3 @@ The workflow uses one BLAS thread per process and writes a separate reproduced d
 | Which controls test sampling and replication? | [Quadrature](quadrature.py) and [fresh fields](repeat.py) |
 | How are conservation and physics verified? | [Unit tests](tests/test_physics.py) and [archive audit](audit.py) |
 
-## Provenance
-
-Prepared as a computational physics study for Esther. The initial implementation, simulation protocol, analysis and writing were generated with AI assistance. All data were calculated from the stated Hamiltonians. The project is an educational research demonstration, with no claim of original publication, institutional affiliation, formal proof or prior research experience. Record independent contributions and extensions separately.
